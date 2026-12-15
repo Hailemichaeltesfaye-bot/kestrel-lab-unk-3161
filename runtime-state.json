@@ -1,0 +1,38 @@
+{
+  "processedRequests": {
+    "chk-R1-1.0.0": {
+      "request_id": "chk-R1-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    },
+    "chk-R2-1.0.0": {
+      "request_id": "chk-R2-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    },
+    "chk-R3-1.0.0": {
+      "request_id": "chk-R3-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    },
+    "chk-R4-1.0.0": {
+      "request_id": "chk-R4-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    },
+    "chk-R5-1.0.0": {
+      "request_id": "chk-R5-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    },
+    "chk-R6-1.0.0": {
+      "request_id": "chk-R6-1.0.0",
+      "status": "handled",
+      "summary": "Dry run fixture handled successfully."
+    }
+  },
+  "processedEvents": {},
+  "moneyKeys": {},
+  "pendingApprovals": {},
+  "ticketPolicies": {}
+}
